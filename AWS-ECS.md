@@ -1,0 +1,1 @@
+The deployment workflow requests a new rollout of the staging or production ECS service after pushing the image to ECR. ECS runs the application container. The repository defines the workflow and container, while infrastructure ownership and the live URL are still to be confirmed.
