@@ -1,0 +1,1 @@
+The deployment workflow authenticates to Amazon Elastic Container Registry and publishes the ARM64 application image tagged for staging or production after migrations succeed. ECR supplies the images used by the ECS services.
