@@ -1,0 +1,1 @@
+Nodemailer connects to the configured SMTP host on port 587 and sends verification codes for signup, sign-in, and email changes. Gmail is the provider in the example environment configuration. These messages let users confirm they control the email address they entered.
