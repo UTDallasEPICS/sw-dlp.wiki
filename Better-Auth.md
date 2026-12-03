@@ -1,0 +1,1 @@
+Better Auth manages passwordless signup and sign-in, email changes, and sessions. The app uses Better Auth’s email OTP plugin to verify email addresses and its Drizzle adapter to store account and session data in SQLite. Learners can sign in with an emailed code without managing a password.
