@@ -1,0 +1,1 @@
+GitHub Actions runs lint, type checks, and tests on pull requests and pushes to the configured branches. Pushes to `stage` and `prod` trigger the deployment workflow. It uses GitHub OIDC to assume an AWS role and coordinate image builds, migrations, and deployment.
