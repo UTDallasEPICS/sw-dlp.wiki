@@ -1,0 +1,1 @@
+The deployment workflow invokes the migration Lambda for the target environment with the S3 location of the Drizzle bundle. The workflow proceeds to publish the image only when the Lambda reports success. This keeps schema changes ahead of the application rollout.
