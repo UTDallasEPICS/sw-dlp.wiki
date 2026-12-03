@@ -1,0 +1,1 @@
+The deployment workflow uploads a ZIP of Drizzle migration files and supporting project files to S3 under a key that includes the commit SHA. It passes the bucket and object key to the migration Lambda so the migration can use the files from that revision.
